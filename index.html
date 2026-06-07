@@ -2,14 +2,16 @@
 <html lang="uk">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Конвертер температур</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <div class="container">
         <h1>🌡️ Конвертер температур</h1>
-        <p>Ось тут буде логіка...</p>
+        <label for="celsius">Градуси Цельсія:</label>
+        <input type="number" id="celsius" placeholder="Наприклад, 25">
+        <button id="convertBtn">Конвертувати → Fahrenheit</button>
+        <p id="result"></p>
     </div>
     <script src="script.js"></script>
 </body>
