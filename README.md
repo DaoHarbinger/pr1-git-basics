@@ -9,3 +9,7 @@
 
 ## Команди Git, які використовувались
 git clone, add, commit, branch, checkout, merge, push
+
+## About
+Цей проєкт створено для виконання практичної роботи з Git (Front-end).  
+Демонструє базові операції: коміти, гілки, злиття, push на GitHub.і
